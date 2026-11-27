@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "CATAT YUK",
+  "packageName": "com.web2apk.catatyuk",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "vibrate",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
